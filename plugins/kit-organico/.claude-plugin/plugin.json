@@ -1,0 +1,9 @@
+{
+  "name": "kit-organico",
+  "version": "0.2.0",
+  "description": "Liga o conector do Kit Organico (etapa 0: ferramentas de teste ping e quem_sou_eu) e traz a skill de boas-vindas que explica o convite.",
+  "author": {
+    "name": "Kit Organico"
+  },
+  "keywords": ["kit-organico", "mcp", "conector"]
+}
